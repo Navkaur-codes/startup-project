@@ -13,7 +13,18 @@
 
 ---
 
-## 1. Phone Repair Shop (friend), follow-up visit
+## 1. Boutique
+1. Ek naya order aata hai toh shuru se end tak kya hota hai? Dikha sakte ho?
+2. Measurement wali copy dikha sakte ho? Kitni purani copies hain?
+3. Last time kab kisi purane customer ka naap dhoondhna pada? Kitna time laga?
+4. Ek din mein kitne customers call karke poochte hain "ready hai kya"? Last call kab aayi thi?
+5. Ek hafte mein kitne orders aate hain? Average order kitne ka hota hai?
+6. Kabhi galat naap ki wajah se dobara silna pada? Kitna nuksaan hua?
+7. Phone pe WhatsApp use karte ho customers ke saath? Kaise?
+8. Kisi cheez pe har mahine paise kharch karte ho dukaan ke liye?
+9. Jaadu wala sawaal + "kisse baat karun?"
+
+## 2. Phone Repair Shop (friend), follow-up visit
 Goal: fill the gaps from the first interview.
 
 1. Ek din mein kitni repairs aati hain? Kitni bahar wali dukaan pe jaati hain?
@@ -26,27 +37,15 @@ Goal: fill the gaps from the first interview.
 8. Kisi cheez pe har mahine paise kharch karte ho, jaise software, recharge, ads?
 9. Jaadu wala sawaal + "kisse baat karun?"
 
-## 2. Boutique
-1. Ek naya order aata hai toh shuru se end tak kya hota hai? Dikha sakte ho?
-2. Measurement wali copy dikha sakte ho? Kitni purani copies hain?
-3. Last time kab kisi purane customer ka naap dhoondhna pada? Kitna time laga?
-4. Ek din mein kitne customers call karke poochte hain "ready hai kya"? Last call kab aayi thi?
-5. Ek hafte mein kitne orders aate hain? Average order kitne ka hota hai?
-6. Kabhi galat naap ki wajah se dobara silna pada? Kitna nuksaan hua?
-7. Phone pe WhatsApp use karte ho customers ke saath? Kaise?
-8. Kisi cheez pe har mahine paise kharch karte ho dukaan ke liye?
-9. Jaadu wala sawaal + "kisse baat karun?"
-
-## 3. Family Business (tracksuits & sportswear for schools)
-1. Ek school ka order aata hai toh pehle message se delivery tak kya hota hai? Last order ka WhatsApp chat dikha sakte ho?
-2. Ek din/hafte mein kitni enquiries aati hain? Kitni order banti hain?
-3. Quote (price) banane mein kitna time lagta hai? Kaun banata hai?
-4. Last time sizes ya pieces mein galti kab hui thi? Kya hua?
-5. "Order ho gaya kya" wale messages ek din mein kitne aate hain? Kaun jawab deta hai?
-6. Dispatch ke time bus number wagairah kaise bhejte ho? Kabhi miss hua?
-7. 6 factories mein order ka status kaise pata chalta hai?
-8. Abhi koi software ya Excel use karte ho? Kyun ya kyun nahi?
-9. Jaadu wala sawaal + "aur kaunsi factories/suppliers se baat karun?"
+## 3. New Bakery
+1. Dukaan khule kitna time hua? Customers zyada kahan se aa rahe hain?
+2. Instagram se order aata hai toh kya hota hai? Last order ka chat dikha sakte ho?
+3. Cake ke custom orders kaise lete ho? Advance, design, pickup time kahan likhte ho?
+4. Last time koi order miss ya galat kab hua tha?
+5. Ek din mein kitne orders, aur average bill kitna?
+6. Instagram pe roz kitna time dete ho? Kya kaam karta hai, kya nahi?
+7. Naye customers laane ke liye abhi kya try kar rahe ho? Kitna kharcha hua?
+8. Jaadu wala sawaal + "kisse baat karun?"
 
 ## 4. Express Vegetarian (restaurant)
 1. Phone pe order aata hai toh kya hota hai? Kaun leta hai, kahan likhte ho?
@@ -59,15 +58,16 @@ Goal: fill the gaps from the first interview.
 8. Kisi cheez pe har mahine paise kharch karte ho, jaise billing machine, ads?
 9. Jaadu wala sawaal + "kisse baat karun?"
 
-## 5. New Bakery
-1. Dukaan khule kitna time hua? Customers zyada kahan se aa rahe hain?
-2. Instagram se order aata hai toh kya hota hai? Last order ka chat dikha sakte ho?
-3. Cake ke custom orders kaise lete ho? Advance, design, pickup time kahan likhte ho?
-4. Last time koi order miss ya galat kab hua tha?
-5. Ek din mein kitne orders, aur average bill kitna?
-6. Instagram pe roz kitna time dete ho? Kya kaam karta hai, kya nahi?
-7. Naye customers laane ke liye abhi kya try kar rahe ho? Kitna kharcha hua?
-8. Jaadu wala sawaal + "kisse baat karun?"
+## 5. Family Business (tracksuits & sportswear for schools), not in my top 3, lower priority
+1. Ek school ka order aata hai toh pehle message se delivery tak kya hota hai? Last order ka WhatsApp chat dikha sakte ho?
+2. Ek din/hafte mein kitni enquiries aati hain? Kitni order banti hain?
+3. Quote (price) banane mein kitna time lagta hai? Kaun banata hai?
+4. Last time sizes ya pieces mein galti kab hui thi? Kya hua?
+5. "Order ho gaya kya" wale messages ek din mein kitne aate hain? Kaun jawab deta hai?
+6. Dispatch ke time bus number wagairah kaise bhejte ho? Kabhi miss hua?
+7. 6 factories mein order ka status kaise pata chalta hai?
+8. Abhi koi software ya Excel use karte ho? Kyun ya kyun nahi?
+9. Jaadu wala sawaal + "aur kaunsi factories/suppliers se baat karun?"
 
 ---
 

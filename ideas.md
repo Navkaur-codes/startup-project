@@ -1,6 +1,20 @@
 # My Top 3 Ideas
 
-## 1. Repair Tracker for Phone Shops
+## 1. Measurement Book + "Ready" Alerts for Boutiques
+
+**Pitch:** Every customer's measurements saved on the phone and searchable by name or number, plus an automatic WhatsApp message when their outfit is ready.
+
+**The business:** A boutique I know (stitching and tailoring).
+
+**How they handle it today:**
+- Measurements are written with pen in a copy.
+- Customers have to call or come to the shop to find out whether their clothes are ready.
+
+**Who I'll talk to this week:** The boutique owner.
+
+---
+
+## 2. Repair Tracker for Phone Shops
 
 **Pitch:** A job card for every repair. The customer gets a WhatsApp message when the phone is ready, and the shop sees what it owes the outside repair shops.
 
@@ -17,30 +31,14 @@
 
 ---
 
-## 2. Measurement Book + "Ready" Alerts for Boutiques
+## 3. Online Menu + Ordering for Bakeries and Food Shops
 
-**Pitch:** Every customer's measurements saved on the phone and searchable by name or number, plus an automatic WhatsApp message when their outfit is ready.
+**Pitch:** A simple website with a QR menu the shop can update in a minute, plus an order form that sends phone and Instagram orders straight to WhatsApp.
 
-**The business:** A boutique I know (stitching and tailoring).
-
-**How they handle it today:**
-- Measurements are written with pen in a copy.
-- Customers have to call or come to the shop to find out whether their clothes are ready.
-
-**Who I'll talk to this week:** The boutique owner.
-
----
-
-## 3. Bulk Order Desk for School Uniform & Sportswear Makers
-
-**Pitch:** A simple order page for schools: pick the product, enter sizes and piece counts, get a quote, and receive status and dispatch updates (including the bus number) without asking on WhatsApp.
-
-**The business:** My family's business. They make military tracksuits and sportswear for schools and run 6 factories.
+**The businesses:** A newly opened bakery, Express Vegetarian (a buffet and single-item restaurant), and fast food shops like them.
 
 **How they handle it today:**
-- Orders come in on WhatsApp: sizes, number of pieces, and "how much will it cost?"
-- They send sample images by hand.
-- Customers keep asking "is it done?"
-- When the order goes out, they message the receiver with the bus number and delivery details.
+- **Bakery:** Only an Instagram page, no website. Orders come through Instagram DMs.
+- **Express Vegetarian:** No website. Menus are printed and placed on each table, so a price change means reprinting. Orders also come in by phone, and they handle cash and billing themselves.
 
-**Who I'll talk to this week:** The family member who handles the WhatsApp orders (and whoever manages dispatch).
+**Who I'll talk to this week:** The bakery owner and the Express Vegetarian owner.
