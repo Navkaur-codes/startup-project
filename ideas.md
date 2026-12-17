@@ -42,3 +42,20 @@
 - **Express Vegetarian:** No website. Menus are printed and placed on each table, so a price change means reprinting. Orders also come in by phone, and they handle cash and billing themselves.
 
 **Who I'll talk to this week:** The bakery owner and the Express Vegetarian owner.
+
+---
+
+# More Ideas
+
+## 4. Fee Tracker + Reminders for Coaching Centres
+
+**Pitch:** Every student's fee status in one place, with automatic WhatsApp reminders to parents before and after the due date, and a receipt sent when they pay.
+
+**The business:** Small coaching centres and tuition classes (school subjects, competitive exam prep, IELTS).
+
+**How they handle it today:**
+- Fee records are kept in a register (or a basic Excel sheet).
+- When fees are late, the owner or staff calls parents one by one.
+- Hard to see at a glance who has paid this month and who hasn't. Cash and UPI payments get mixed up.
+
+**Who I'll talk to this week:** No contact yet. Find one coaching centre near college (ask classmates which ones they attend) and ask the owner or person who collects fees for 10 minutes.

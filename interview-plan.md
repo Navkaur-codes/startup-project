@@ -69,6 +69,16 @@ Goal: fill the gaps from the first interview.
 8. Abhi koi software ya Excel use karte ho? Kyun ya kyun nahi?
 9. Jaadu wala sawaal + "aur kaunsi factories/suppliers se baat karun?"
 
+## 6. Coaching Centre (no contact yet: find one near college)
+1. Fees kaise collect karte ho? Fee register dikha sakte ho?
+2. Kitne students hain? Fees monthly hai ya installment mein?
+3. Is mahine kitne students ki fees late hai? Kaise pata chala?
+4. Last time late fees ke liye kisi parent ko call karna pada, kya hua tha?
+5. Har mahine fees yaad dilane mein kitna time lagta hai? Kaun karta hai?
+6. Cash aur UPI ka hisab kaise rakhte ho? Kabhi galti hui?
+7. Koi app ya software try kiya hai? Kyun chhoda ya kyun nahi liya?
+8. Jaadu wala sawaal + "aur kis coaching wale se baat karun?"
+
 ---
 
 ## After each visit, write down
