@@ -1,0 +1,91 @@
+1
+00:00:00,500 --> 00:00:07,624
+Meet ShelfLekha: stock and accounts for a mobile repair shop, built meeting by meeting with its owner.
+
+2
+00:00:07,824 --> 00:00:15,108
+Two phones, one shop, live data. Here is the approved click-through, running live.
+
+3
+00:00:16,408 --> 00:00:19,544
+The worker logs in on his own phone.
+
+4
+00:00:20,744 --> 00:00:24,965
+A customer wants a glass for a Redmi Note 13.
+
+5
+00:00:25,165 --> 00:00:31,041
+He types the model and sees everything that fits, with its rack and box.
+
+6
+00:00:32,241 --> 00:00:36,885
+Something out of stock goes on the reorder list in two taps.
+
+7
+00:00:37,085 --> 00:00:40,933
+The whole list goes to the supplier on WhatsApp.
+
+8
+00:00:43,906 --> 00:00:52,551
+On Bill, he types OA for a folder and F1 for a repair, then the repair charge.
+
+9
+00:00:52,751 --> 00:00:58,192
+He picks the customer and saves. Stock drops by itself.
+
+10
+00:00:59,392 --> 00:01:03,702
+A pre-order is marked bought, with its cost price.
+
+11
+00:01:03,902 --> 00:01:08,666
+At pickup, one last bargain, and it counts as a sale.
+
+12
+00:01:11,764 --> 00:01:17,247
+My Day shows his bills today, and he adds a shop expense in seconds.
+
+13
+00:01:19,730 --> 00:01:26,322
+Udhar is tracked per customer. A part payment is taken and the balance updates.
+
+14
+00:01:28,039 --> 00:01:33,240
+Now the owner's phone. Everything the worker did is already here.
+
+15
+00:01:33,440 --> 00:01:41,227
+Sales and profit, split by stock, repair, on-spot and pre-order, with every sale listed.
+
+16
+00:01:42,427 --> 00:01:48,203
+Costs stay private. The owner taps ⓘ and enters his PIN.
+
+17
+00:01:48,403 --> 00:01:52,859
+The cost shows for a few seconds, then hides again.
+
+18
+00:01:54,059 --> 00:02:01,118
+His whole stock list comes in from Excel. Bad rows are flagged; good rows are imported.
+
+19
+00:02:02,318 --> 00:02:09,502
+Every sale saves the customer, so he can send offers on WhatsApp, one customer at a time.
+
+20
+00:02:10,702 --> 00:02:18,025
+The activity log records logins and every cost reveal. Devices can be logged out from here.
+
+21
+00:02:18,225 --> 00:02:22,706
+And one tap hides every amount when a customer is watching.
+
+22
+00:02:23,906 --> 00:02:28,697
+Every screen you saw was tested and approved by the owner himself.
+
+23
+00:02:28,897 --> 00:02:32,757
+Try it yourself at the link on screen.
